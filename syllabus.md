@@ -5,7 +5,7 @@
 
 **Columbia University | Department of Computer Science**  
 Instructor: Prof. Zishen Wan · Fridays 10:10 AM - 12:00 PM · MUDD Building 825  
-Generated from the canonical course website on Thursday, November 19, 2026.
+Generated from the canonical course website on Sunday, December 6, 2026.
 
 > **Canonical-source notice.** This syllabus is generated from the same source as the course website. The live website and Canvas announcements govern later schedule or logistics updates.
 
@@ -86,7 +86,7 @@ Presenters read the full paper, appendices, and artifact documentation. Everyone
 | Paper presentation & discussion leadership | 15% |
 | Engagement & participation | 10% |
 | Project proposal | 10% |
-| Project check-ins P1-P4 (completion-based) | 15% |
+| Project check-ins P1-P3 & project website (completion-based) | 15% |
 | Midterm presentation | 10% |
 | Final poster | 10% |
 | Final paper & artifact | 30% |
@@ -130,15 +130,14 @@ The project is the center of the course: a carefully scoped research effort that
 | Nov 6 | Midterm - Midterm presentation (in class) | Present the question, approach, baseline, current prototype, and preliminary results.<br>Gather feedback to incorporate into the Nov 9 P2 submission. |
 | Nov 9 | P2 - Prototype & pilot results | Submit a two-page PDF report, including figures and tables and excluding references.<br>Briefly describe your method and current end-to-end prototype.<br>Include one pilot comparison figure, explain your findings, and outline next steps and the main remaining risk.<br>[LaTeX template (ZIP)](assets/templates/coms6998-project-p2.zip) · [PDF preview](assets/templates/coms6998-project-p2.pdf) |
 | Nov 25 | P3 - Evaluation plan & initial results | Submit a two-page PDF report, including figures and tables and excluding references.<br>Fix the workloads, held-out condition, baselines, and metrics.<br>Submit initial comparisons against the baselines, the planned ablations, and a failure or boundary case to study.<br>[LaTeX template (ZIP)](assets/templates/coms6998-project-p3.zip) · [PDF preview](assets/templates/coms6998-project-p3.pdf) |
-| Dec 7 | P4 - Main results & ablations | Submit main results, an ablation, and a failure or boundary case.<br>Include repeated measurements or uncertainty where relevant. |
-| Dec 11 | Poster - Final poster presentation (in class) | Upload the poster by Dec 10.<br>Present your project in class on Dec 11. |
-| Dec 18 | Final - Final paper & artifact | Submit the final paper, artifact, and figure-generation scripts.<br>Include responses to feedback and individual contributions. |
+| Dec 11 | Poster - Final poster presentation (in class) | Upload the poster PDF to CourseWorks by Dec 10, 11:59 PM ET.<br>Present your project in class on Dec 11. |
+| Dec 18 | Final - Final paper, code & project website | Submit an eight- to ten-page final paper (excluding references and the Artifact Appendix), with individual contributions, an AI use statement, and an Artifact Appendix.<br>Submit your code as a separate ZIP with a clear README.<br>Submit a one-page project website as a self-contained folder; it replaces P4.<br>[LaTeX template (ZIP)](assets/templates/coms6998-project-final.zip) · [PDF preview](assets/templates/coms6998-project-final.pdf) |
 
-All written deliverables are due at 11:59 PM ET. The project proposal (P0) and P1-P4 are due on Mondays after the corresponding Friday class, except P3, which is due Wednesday, Nov 25, before the Thanksgiving break. Presentation materials remain due before class; the final submission follows its listed date. Check-ins P1-P4 are pacing devices, graded on completeness. P1-P4 are two-page progress reports (including figures and tables, excluding references) that build on prior work and reflect updates to the project direction. Submit organized code and reproduction instructions with the final report. No course deadline falls on the Thanksgiving holiday.
+All written deliverables are due at 11:59 PM ET. The project proposal (P0) and P1-P3 are due on Mondays after the corresponding Friday class, except P3, which is due Wednesday, Nov 25, before the Thanksgiving break. Presentation materials remain due before class; the final submission follows its listed date. Check-ins P1-P3 are pacing devices, graded on completeness. P1-P3 are two-page progress reports (including figures and tables, excluding references) that build on prior work and reflect updates to the project direction. P4 is replaced by a project website, due with the final paper and graded on completeness. No course deadline falls on the Thanksgiving holiday.
 
 ### Final submission
 
-An eight- to ten-page conference-style paper (excluding references and appendices); a repository with pinned environment, one-command smoke test, and a documented reproduction path for one central result; machine-readable results with scripts regenerating principal figures; an experiment manifest covering seeds, configurations, models, machines, tool versions, and resource budgets; a response-to-feedback memo and individual contribution statements.
+Due Dec 18, 11:59 PM ET. (1) Final paper: an eight- to ten-page conference-style paper using the course LaTeX template, excluding references and the Artifact Appendix, with individual contribution statements, an AI use statement, and an Artifact Appendix of at most two pages. (2) Code: a separate ZIP named by team ID (e.g., A1_code.zip) with a clear README covering a pinned environment, a one-command smoke test, a documented reproduction path for one central result, the scripts that regenerate each principal figure and table from machine-readable results, and an experiment manifest covering seeds, configurations, models, machines, tool versions, and resource budgets. (3) Project website: a one-page website submitted as a self-contained folder (e.g., A1_website.zip) with index.html at the top level and local assets; a public link in the paper is optional.
 
 ### Project candidates
 
@@ -592,22 +591,19 @@ Required readings appear first. Optional readings are listed separately, one pap
 - [Chip-Chat: Challenges and Opportunities in Conversational Hardware Design (MLCAD 2023)](https://arxiv.org/abs/2305.13243)
 - [Redwood: A Frontier AI Accelerator Designed, Verified, and Deployed from Scratch in 2 Weeks by AI (2026)](https://arxiv.org/abs/2608.26418)
 
-**Deadlines**
-
-- Dec 7, 11:59 PM - P4 main results & ablations
-
 ### Week 13 · Friday, December 11, 2026
 
 **Final Project Poster Session** · Synthesis
 
 **Research question of the week:** What general principle does a research result establish, and where does that principle stop applying?
 
+- [Presentation order](https://docs.google.com/spreadsheets/d/1Onq9G_wzRuuEnGHdQXAT3Vg-At6H93aN8mkit25Xwoo/edit?gid=34354815#gid=34354815)
 - **Format note:** Poster showcase; no mini-lecture and no assigned papers.
 
 **Deadlines**
 
-- Dec 10, 11:59 PM - posters in shared folder
-- Dec 18, 11:59 PM - final paper & artifact
+- Dec 10, 11:59 PM - poster PDF (submitted via CourseWorks)
+- Dec 18, 11:59 PM - final paper, code & project website ([LaTeX template (ZIP)](assets/templates/coms6998-project-final.zip))
 
 ## Policies
 

@@ -24,7 +24,7 @@ grading:
   - {component: "Paper presentation & discussion leadership", weight: 15}
   - {component: "Engagement & participation", weight: 10}
   - {component: "Project proposal", weight: 10}
-  - {component: "Project check-ins P1-P4 (completion-based)", weight: 15}
+  - {component: "Project check-ins P1-P3 & project website (completion-based)", weight: 15}
   - {component: "Midterm presentation", weight: 10}
   - {component: "Final poster", weight: 10}
   - {component: "Final paper & artifact", weight: 30}
@@ -62,18 +62,17 @@ milestones:
     template_url: "assets/templates/coms6998-project-p3.zip"
     template_label: "LaTeX template (ZIP)"
     template_preview_url: "assets/templates/coms6998-project-p3.pdf"
-  - date: 2026-12-07
-    id: P4
-    name: "Main results & ablations"
-    checklist: ["Submit main results, an ablation, and a failure or boundary case.", "Include repeated measurements or uncertainty where relevant."]
   - date: 2026-12-11
     id: Poster
     name: "Final poster presentation (in class)"
-    checklist: ["Upload the poster by Dec 10.", "Present your project in class on Dec 11."]
+    checklist: ["Upload the poster PDF to CourseWorks by Dec 10, 11:59 PM ET.", "Present your project in class on Dec 11."]
   - date: 2026-12-18
     id: Final
-    name: "Final paper & artifact"
-    checklist: ["Submit the final paper, artifact, and figure-generation scripts.", "Include responses to feedback and individual contributions."]
+    name: "Final paper, code & project website"
+    checklist: ["Submit an eight- to ten-page final paper (excluding references and the Artifact Appendix), with individual contributions, an AI use statement, and an Artifact Appendix.", "Submit your code as a separate ZIP with a clear README.", "Submit a one-page project website as a self-contained folder; it replaces P4."]
+    template_url: "assets/templates/coms6998-project-final.zip"
+    template_label: "LaTeX template (ZIP)"
+    template_preview_url: "assets/templates/coms6998-project-final.pdf"
 
 registrar_dates:
   - {date: 2026-09-18, note: "Last day to add (Change of Program)"}
@@ -329,7 +328,6 @@ weeks:
       - {title: "SpecLLM: Exploring Generation and Review of VLSI Design Specification with Large Language Model (2024)", url: "https://arxiv.org/abs/2401.13266"}
       - {title: "Chip-Chat: Challenges and Opportunities in Conversational Hardware Design (MLCAD 2023)", url: "https://arxiv.org/abs/2305.13243"}
       - {title: "Redwood: A Frontier AI Accelerator Designed, Verified, and Deployed from Scratch in 2 Weeks by AI (2026)", url: "https://arxiv.org/abs/2608.26418"}
-    deadlines: ["Dec 7, 11:59 PM - P4 main results & ablations"]
 
   - week: 13
     date: 2026-12-11
@@ -337,4 +335,7 @@ weeks:
     title: "Final Project Poster Session"
     research_question: "What general principle does a research result establish, and where does that principle stop applying?"
     type: poster
-    deadlines: ["Dec 10, 11:59 PM - posters in shared folder", "Dec 18, 11:59 PM - final paper & artifact"]
+    presentation_order_url: "https://docs.google.com/spreadsheets/d/1Onq9G_wzRuuEnGHdQXAT3Vg-At6H93aN8mkit25Xwoo/edit?gid=34354815#gid=34354815"
+    deadlines: ["Dec 10, 11:59 PM - poster PDF (submitted via CourseWorks)", "Dec 18, 11:59 PM - final paper, code & project website"]
+    deadline_templates:
+      "final paper, code & project website": "assets/templates/coms6998-project-final.zip"

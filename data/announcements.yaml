@@ -2,6 +2,10 @@
 # Keep each item short; the homepage displays the latest three.
 
 announcements:
+  - date: 2026-12-02
+    title: "Extended office hours"
+    body: "Office hours on Wednesday, Dec 2 are extended to 4-6 PM (ET), CSB 522."
+
   - date: 2026-10-12
     title: "Project office hours"
     body: 'Discuss your project proposal, current progress, and next steps, and get feedback on any questions or challenges. Oct 14, 4-6 PM; Oct 15, 11 AM-12 PM & 3-5 PM (ET). CSB 522.'

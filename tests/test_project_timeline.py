@@ -14,7 +14,6 @@ class ProjectTimelineTest(unittest.TestCase):
             'Midterm': dt.date(2026, 11, 6),
             'P2': dt.date(2026, 11, 9),
             'P3': dt.date(2026, 11, 25),
-            'P4': dt.date(2026, 12, 7),
             'Poster': dt.date(2026, 12, 11),
             'Final': dt.date(2026, 12, 18),
         })
@@ -36,6 +35,19 @@ class ProjectTimelineTest(unittest.TestCase):
             self.assertNotIn('Oct 19', page)
             self.assertNotIn('Nov 2,', page)
         self.assertIn('incorporate class feedback', build.schedule_body())
+
+    def test_p4_removed_and_final_includes_website(self):
+        self.assertNotIn('P4', {m['id'] for m in build.milestones})
+        weeks = {w['week']: w for w in build.weeks}
+        self.assertFalse(weeks[12].get('deadlines'))
+        self.assertEqual(weeks[13]['deadlines'][1],
+                         'Dec 18, 11:59 PM - final paper, code & project website')
+        self.assertTrue(weeks[13].get('presentation_order_url', '').startswith('https://docs.google.com/'))
+        for page in (build.project_body(), build.syllabus_markdown(), build.schedule_body()):
+            self.assertNotIn('Dec 7, 11:59 PM', page)
+            self.assertNotIn('response-to-feedback', page)
+        self.assertIn('Presentation order', build.schedule_body())
+        self.assertIn('Project website', build.project_body())
 
 
 if __name__ == '__main__':

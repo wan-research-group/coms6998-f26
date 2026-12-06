@@ -61,18 +61,19 @@ When a template is ready, add `template_url` to that milestone; its link appears
 in both the project page and syllabus. Optional `template_label` and
 `template_preview_url` provide a descriptive download label and a PDF preview.
 No placeholder links are shown.
-Editable sources are in `templates/project-proposal/`, `templates/project-p1/`,
-and `templates/project-p2/`;
+Editable sources are in `templates/project-proposal/`, `templates/project-p1/`
+through `templates/project-p3/`, and `templates/project-final/`;
 published ZIP and PDF copies are in `assets/templates/`. After editing the sources,
 rebuild both copies and verify that the ZIP matches the source files before publishing.
-P1-P4 require two-page progress reports, including figures and tables and excluding
+P1-P3 require two-page progress reports, including figures and tables and excluding
 references. P1 focuses on exploration, project updates, and implementation progress.
 P2 focuses on the method, prototype, a pilot comparison, and next steps.
-Organized code and reproduction instructions are submitted with the final report.
-The project proposal (P0) and P1-P4 are due on Mondays at 11:59 PM ET;
-presentation materials and the final submission follow their listed dates.
-The December 11 class is the final poster presentation; the final paper and
-artifact are due December 18.
+P4 was removed on December 6 and replaced by a project website, due with the final paper.
+The project proposal (P0) and P1-P3 are due on Mondays at 11:59 PM ET (P3 on Wednesday,
+November 25); presentation materials and the final submission follow their listed dates.
+The December 11 class is the final poster presentation; its presentation order is linked
+from week 13 through `presentation_order_url`. The final paper (8 to 10 pages, using the
+final LaTeX template), code ZIP, and project website folder are due December 18.
 Keep milestone dates and the corresponding weekly `deadlines` aligned. The
 home-page table explicitly shows due dates that differ from the Friday class date.
 The Now deadline card shows all unexpired deadlines belonging to the same week

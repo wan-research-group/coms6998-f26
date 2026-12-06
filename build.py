@@ -143,22 +143,27 @@ PROJECT_TRACKS = [
 ]
 
 PROJECT_DEADLINE_POLICY = (
-    "All written deliverables are due at 11:59 PM ET. The project proposal (P0) and P1-P4 "
+    "All written deliverables are due at 11:59 PM ET. The project proposal (P0) and P1-P3 "
     "are due on Mondays after the corresponding Friday class, except P3, which is due "
     "Wednesday, Nov 25, before the Thanksgiving break. Presentation materials remain "
-    "due before class; the final submission follows its listed date. Check-ins P1-P4 "
-    "are pacing devices, graded on completeness. P1-P4 are two-page progress reports (including "
+    "due before class; the final submission follows its listed date. Check-ins P1-P3 "
+    "are pacing devices, graded on completeness. P1-P3 are two-page progress reports (including "
     "figures and tables, excluding references) that build on prior work and reflect updates to "
-    "the project direction. Submit organized code and reproduction "
-    "instructions with the final report. No course deadline falls on the Thanksgiving holiday."
+    "the project direction. P4 is replaced by a project website, due with the final paper "
+    "and graded on completeness. No course deadline falls on the Thanksgiving holiday."
 )
 
 FINAL_SUBMISSION = (
-    "An eight- to ten-page conference-style paper (excluding references and appendices); a "
-    "repository with pinned environment, one-command smoke test, and a documented reproduction "
-    "path for one central result; machine-readable results with scripts regenerating principal "
-    "figures; an experiment manifest covering seeds, configurations, models, machines, tool "
-    "versions, and resource budgets; a response-to-feedback memo and individual contribution statements."
+    "Due Dec 18, 11:59 PM ET. (1) Final paper: an eight- to ten-page conference-style paper "
+    "using the course LaTeX template, excluding references and the Artifact Appendix, with "
+    "individual contribution statements, an AI use statement, and an Artifact Appendix of at most "
+    "two pages. (2) Code: a separate ZIP named by team ID (e.g., A1_code.zip) with a clear README "
+    "covering a pinned environment, a one-command smoke test, a documented reproduction path for "
+    "one central result, the scripts that regenerate each principal figure and table from "
+    "machine-readable results, and an experiment manifest covering seeds, configurations, models, "
+    "machines, tool versions, and resource budgets. (3) Project website: a one-page website "
+    "submitted as a self-contained folder (e.g., A1_website.zip) with index.html at the top level "
+    "and local assets; a public link in the paper is optional."
 )
 
 AI_POLICY_STANCE = (

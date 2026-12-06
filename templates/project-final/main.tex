@@ -1,0 +1,254 @@
+% COMS 6998, Fall 2026 -- Final Paper
+% Based on the course proposal and P1-P3 templates and the official ISCA 2026 IEEE class.
+% Overleaf: upload the ZIP, select main.tex, and use pdfLaTeX.
+% Local: latexmk -pdf main.tex
+%
+% Replace the guidance and bracketed fields with your project content.
+% Main paper: 8 to 10 pages, excluding references and the Artifact Appendix.
+% Artifact Appendix: at most two pages, after the references.
+% Figures and tables in the main paper count toward the page limit.
+% Retain the supplied formatting (two columns, 10 pt, US Letter).
+
+\documentclass[conference,10pt,letterpaper]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{flushend}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\field}[1]{\textit{[#1]}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\title{\field{Project Title: Identify the Problem and Core Idea}}
+\author{\IEEEauthorblockN{\field{Student 1 (UNI)}, \field{Student 2 (UNI)}, \field{Student 3 (UNI)}}
+\IEEEauthorblockA{COMS 6998: AI-Native Computing $\mid$ Fall 2026\\
+Final Paper $\mid$ Due December 18, 2026, 11:59 PM ET}}
+
+\begin{document}
+\maketitle
+\thispagestyle{plain}
+\pagestyle{plain}
+
+\begin{abstract}
+In 150 to 200 words, state the problem and why it matters, the research
+question, your approach in one or two sentences, and the main result with
+numbers: the improvement over the strongest baseline, on which workload,
+under which budget. End with the most important limitation or boundary
+you found.
+\end{abstract}
+
+\noindent\textbf{Format.} Write \textbf{8 to 10 pages}, excluding references
+and the Artifact Appendix. Figures and tables in the main paper count toward the page
+limit. Include as many figures and tables as your paper needs to support its
+claims. Use the sections below as a starting point; you may rename, merge, or
+reorder sections when your project calls for it, as long as each element is
+covered. Complete the Individual Contributions and AI Use Statement sections
+and the Artifact Appendix (at most two pages).
+\textbf{Delete this paragraph before submission.}
+
+\section{Introduction}
+\textbf{Context and problem.} Describe the workload, application, or
+computing system and the specific problem you address.
+
+\textbf{Gap.} Explain why existing systems or methods fall short, ideally
+with one concrete observation or measurement.
+
+\textbf{Research question and claim.} State your research question and the
+precise, falsifiable claim your paper tests.
+
+\textbf{Approach and results.} Summarize your approach and the key results
+with numbers, baselines, and budgets.
+
+\textbf{Contributions.} List your main contributions, for example:
+\begin{itemize}
+\item \field{A characterization or insight that motivates the design.}
+\item \field{The mechanism and its implementation.}
+\item \field{An evaluation against at least two baselines, with ablations,
+a held-out condition, and failure analysis.}
+\end{itemize}
+
+\section{Background and Motivation}
+Introduce the background a reader in architecture or systems needs to follow
+the paper. Present the motivating evidence: a characterization, measurement,
+or small experiment that reveals the opportunity or bottleneck your approach
+targets. Explain what the evidence shows and why
+a simple fix is not enough.
+
+\section{Approach}
+This is the core of the paper. You may split it into two or three sections, for example one per major component,
+or a design section followed by an implementation section.
+
+\subsection{Overview}
+Give the big picture first: the key insight, the main components, and how
+they work together, ideally with an overview figure. Walk through one example of
+how a request, task, or design flows through the system.
+
+\subsection{\field{Key Mechanism}}
+Describe each key mechanism in its own subsection, with a descriptive title.
+Explain how it works and why it should improve the target metric, not only
+that it does. Justify the main design choices against the alternatives you
+considered, and state the assumptions the mechanism relies on.
+
+\subsection{Implementation}
+Describe how you built the approach: the tools, codebases, simulators, or
+platforms you build on, what you added or changed, and any engineering
+choices that affect the results, such as overheads or approximations.
+
+\section{Experimental Methodology}
+Describe the setup used for all results so that another team could repeat
+it. Depending on your project, this may include:
+\begin{itemize}
+\item \textbf{Workloads:} the workloads, datasets, models, or design tasks,
+including at least one held-out workload, configuration, system scale, or
+design budget.
+\item \textbf{Baselines:} at least two meaningful baselines, with a classical
+or non-agentic baseline where applicable. Explain how each was configured or
+tuned and how budgets were matched.
+\item \textbf{Metrics:} task quality or success, reported together with the
+relevant systems metrics such as latency, throughput, memory, energy, area,
+or cost.
+\item \textbf{Platform:} hardware, simulators, models, and tools, with
+versions.
+\item \textbf{Runs and statistics:} the number of runs or seeds per result
+and how you report variation or uncertainty.
+\end{itemize}
+Report the resources used in Table~\ref{tab:budget}.
+
+\begin{table}[!htb]
+\caption{Resource budgets used for the reported results.}
+\label{tab:budget}
+\centering
+\begin{tabularx}{\columnwidth}{@{}P{0.36\columnwidth}Y@{}}
+\toprule
+\textbf{Resource} & \textbf{Budget and usage} \\
+\midrule
+Compute (GPU or CPU hours) & \field{e.g., hardware type, hours used.} \\
+API calls and tokens & \field{e.g., model, tokens, cost.} \\
+Simulation or EDA runs & \field{e.g., tool, runs, hours.} \\
+Wall-clock time & \field{e.g., per experiment and in total.} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Evaluation}
+Organize this section around the questions your evaluation answers. In
+every figure and table caption, state the workload, baselines, metrics,
+configuration, and number of runs.
+
+% Example figure (place figure files in a figures/ folder):
+% \begin{figure}[t]
+% \centering
+% \includegraphics[width=\columnwidth]{figures/main-result.pdf}
+% \caption{Main result. State the workload, baselines, metrics, configuration,
+% and number of runs; show variation or uncertainty.}
+% \label{fig:main-result}
+% \end{figure}
+% Use figure* for a figure that spans both columns.
+
+\subsection{Main Results}
+Compare your method with the baselines on the main workloads
+State whether the results support your claim, by how
+much, and with what variation or uncertainty.
+
+\subsection{Ablation Study}
+For each ablation or controlled intervention, state the component you remove
+or vary, the part of the claim it tests, and what the result shows about the
+mechanism.
+
+\subsection{Held-Out Evaluation}
+Report results on the held-out workload, configuration, system scale, or
+design budget, and discuss how well the results transfer.
+
+\subsection{Sensitivity and Overhead}
+Optional. Report sensitivity to key parameters and the overhead of your
+approach, if relevant.
+
+\section{Related Work}
+Position your work against the closest prior work, organized by theme. For
+each theme, explain how your work builds on or differs from it
+\cite{dao2022flashattention}; replace this example with your own references.
+
+\section{Discussion and Conclusion}
+\textbf{Limitations.} Discuss threats to validity, assumptions that may not
+hold, and the limitations of your evaluation.
+
+\textbf{Takeaways.} State what general principle your results establish and
+where that principle stops applying.
+
+\textbf{Conclusion.} Summarize the problem, your approach, the main findings,
+and the most promising next step.
+
+\section*{Individual Contributions}
+For each team member, describe their specific contributions to the design,
+implementation, experiments, analysis, and writing. Single-member teams
+also complete this section.
+
+\begin{itemize}
+\item \textbf{\field{Student 1}:} \field{Contributions.}
+\item \textbf{\field{Student 2}:} \field{Contributions.}
+\item \textbf{\field{Student 3}:} \field{Contributions.}
+\end{itemize}
+
+\section*{AI Use Statement}
+Briefly describe any meaningful AI assistance (for example, in coding,
+experiments, literature search, or writing) and how you checked the
+results.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+% The Artifact Appendix does not count toward the page limit (at most two pages).
+\appendices
+\section*{Artifact Appendix}
+\renewcommand{\thesubsection}{\Alph{subsection}}
+Modeled on conference artifact-evaluation appendices. Submit your code
+separately; its README should give the full details, and this appendix should
+let a reader reproduce your central result without guessing.
+
+\subsection{Abstract}
+In a few sentences, describe the artifact: what it contains, what it runs,
+and which results in the paper it reproduces.
+
+\subsection{Artifact Checklist}
+\begin{center}
+\begin{tabularx}{\columnwidth}{@{}P{0.30\columnwidth}Y@{}}
+\toprule
+\textbf{Item} & \textbf{Details} \\
+\midrule
+Code & \field{Repository URL or the name of the submitted folder.} \\
+Hardware & \field{e.g., GPU type and count, CPU, memory, FPGA or board.} \\
+Software & \field{OS, key libraries, simulators, EDA tools, models, with versions.} \\
+Data and models & \field{Datasets, traces, benchmarks, model checkpoints, and how to obtain them.} \\
+Metrics & \field{Metrics reported by the scripts.} \\
+Time to set up & \field{Approximate.} \\
+Time to run & \field{Smoke test and central result, approximate.} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{Installation}
+Describe how to set up the pinned environment (for example, a lock file,
+container, or requirements file with versions) in a few commands.
+
+\subsection{Experiment Workflow}
+\textbf{Smoke test.} Give the single command that checks the installation,
+its expected output, and its runtime.
+
+\textbf{Central result.} Give the command or short sequence of commands that
+reproduces one central result of the paper (name the figure or table), and
+the scripts that regenerate it from machine-readable results.
+
+\subsection{Evaluation and Expected Results}
+State the expected output for the central result, including the values or
+trends a reader should observe and the expected run-to-run variation.
+
+\subsection{Experiment Manifest}
+State where the manifest is in your code and what it records: seeds,
+configurations, models, machines, tool versions, and resource budgets.
+
+\end{document}

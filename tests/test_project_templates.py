@@ -46,5 +46,26 @@ class ProjectTemplatesTest(unittest.TestCase):
                 self.assertEqual(archive.read(name), (sources / name).read_bytes())
 
 
+    def test_final_template_downloads_match_sources(self):
+        final = next(m for m in build.milestones if m['id'] == 'Final')
+        week = next(w for w in build.weeks if w['week'] == 13)
+        deadline = week['deadlines'][1]
+        self.assertEqual(build.deadline_template_url(week, deadline), final['template_url'])
+        page, syllabus = build.project_body(), build.syllabus_markdown()
+        for field in ('template_url', 'template_preview_url'):
+            url = final[field]
+            self.assertTrue((build.ROOT / url).is_file())
+            self.assertIn(f'href="{url}"', page)
+            self.assertIn(f']({url})', syllabus)
+        self.assertTrue((build.ROOT / final['template_preview_url']).read_bytes().startswith(b'%PDF-'))
+        sources = build.ROOT / 'templates/project-final'
+        expected = {'main.tex', 'references.bib', 'IEEEtran.cls', 'IEEEtran_HOWTO.pdf', 'README.md'}
+        with ZipFile(build.ROOT / final['template_url']) as archive:
+            self.assertIsNone(archive.testzip())
+            self.assertEqual(set(archive.namelist()), expected)
+            for name in expected:
+                self.assertEqual(archive.read(name), (sources / name).read_bytes())
+
+
 if __name__ == '__main__':
     unittest.main()
