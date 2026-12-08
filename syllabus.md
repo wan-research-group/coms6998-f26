@@ -5,7 +5,7 @@
 
 **Columbia University | Department of Computer Science**  
 Instructor: Prof. Zishen Wan · Fridays 10:10 AM - 12:00 PM · MUDD Building 825  
-Generated from the canonical course website on Sunday, December 6, 2026.
+Generated from the canonical course website on Monday, December 7, 2026.
 
 > **Canonical-source notice.** This syllabus is generated from the same source as the course website. The live website and Canvas announcements govern later schedule or logistics updates.
 
@@ -513,6 +513,7 @@ Required readings appear first. Optional readings are listed separately, one pap
 **Research question of the week:** What makes a design environment informative enough for an AI agent to discover better architectures?
 
 - **Guest lecture:** [Prof. Sagar Karandikar](https://sagark.org/) (UC Berkeley).
+- **Lecture slides:** [Week 10 slides (PDF)](assets/slides/week10-guest-sagar-karandikar.pdf)
 
 **Student-led papers**
 
@@ -568,6 +569,7 @@ Required readings appear first. Optional readings are listed separately, one pap
 **Research question of the week:** How should exploration and verification work together when AI makes consequential design decisions?
 
 - **Guest lecture:** [Dr. Zhengqi Gao](https://zhengqigao.github.io/) (Google DeepMind / Anthropic).
+- **Lecture slides:** [Course summary slides (PDF)](assets/slides/COMS6998_F26_Week12.pdf)
 - **In-class exercise:** In-class critical reading: the RedWood white paper (Architect Labs 2026) audited with the evidence-centered checklist.
 
 **Student-led papers**
