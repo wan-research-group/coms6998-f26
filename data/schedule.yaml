@@ -291,7 +291,9 @@ weeks:
     title: "AI for Computer Architecture II: Architecture 2.0"
     research_question: "What would it take for AI-native design to turn high-level intent into better, physically verified systems and chips?"
     type: seminar
-    guest: {label: "Guest Speaker", name: "Prof. Vijay Janapa Reddi", affiliation: "Harvard", url: "https://vijay.seas.harvard.edu/"}
+    guest: {label: "Guest Speaker", name: "Prof. Vijay Janapa Reddi", affiliation: "Harvard", url: "https://vijay.seas.harvard.edu/", co_speakers: [{name: "Shvetank Prakash", url: "https://edge.seas.harvard.edu/people/shvetank-prakash"}]}
+    slides: "https://docs.google.com/presentation/d/1W7Fr_Z5Khd-sqk2ptYqLlYQLp_CHFfo2mKZTQtLiMio/edit?usp=sharing"
+    slides_label: "Lecture slides (Google Slides)"
     papers:
       - {short_title: "ArchOrchestra", title: "ArchOrchestra: End-to-End Agentic Accelerator Design", venue: "Forthcoming 2026", url: "https://drive.google.com/file/d/1ItrBZMEXQfmqdBGqyGa-gCUz5ANGgoNj/view?usp=sharing", focus: "end-to-end agentic accelerator design", presenters: ["Genhao Zhang", "David Yang"]}
       - {short_title: "Architecture 2.0 (one chapter)", title: "Architecture 2.0: Principles of AI-Native System and Chip Design", venue: "Online book, 2026", url: "https://arch2.mlsysbook.ai/book/index.html", focus: "Read one chapter.", presenters: ["Yiwen Chen", "Charlotte Chen"]}

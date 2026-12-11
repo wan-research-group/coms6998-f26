@@ -5,7 +5,7 @@
 
 **Columbia University | Department of Computer Science**  
 Instructor: Prof. Zishen Wan · Fridays 10:10 AM - 12:00 PM · MUDD Building 825  
-Generated from the canonical course website on Monday, December 7, 2026.
+Generated from the canonical course website on Friday, December 11, 2026.
 
 > **Canonical-source notice.** This syllabus is generated from the same source as the course website. The live website and Canvas announcements govern later schedule or logistics updates.
 
@@ -539,7 +539,8 @@ Required readings appear first. Optional readings are listed separately, one pap
 
 **Research question of the week:** What would it take for AI-native design to turn high-level intent into better, physically verified systems and chips?
 
-- **Guest lecture:** [Prof. Vijay Janapa Reddi](https://vijay.seas.harvard.edu/) (Harvard).
+- **Guest lecture:** [Prof. Vijay Janapa Reddi](https://vijay.seas.harvard.edu/) and [Shvetank Prakash](https://edge.seas.harvard.edu/people/shvetank-prakash) (Harvard).
+- **Lecture slides:** [Lecture slides (Google Slides)](https://docs.google.com/presentation/d/1W7Fr_Z5Khd-sqk2ptYqLlYQLp_CHFfo2mKZTQtLiMio/edit?usp=sharing)
 
 **Student-led papers**
 

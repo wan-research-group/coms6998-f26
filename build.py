@@ -508,8 +508,9 @@ def dated_deadlines() -> list[dict]:
 
 def guest_html(guest: dict) -> str:
     """Only confirmed speakers belong in the published course data."""
-    name = f'<a href="{esc(guest["url"])}" target="_blank" rel="noopener">{esc(guest["name"])}</a>'
-    return f'{name} ({esc(guest["affiliation"])})'
+    people = [guest, *guest.get("co_speakers", [])]
+    names = [f'<a href="{esc(p["url"])}" target="_blank" rel="noopener">{esc(p["name"])}</a>' for p in people]
+    return f'{" and ".join(names)} ({esc(guest["affiliation"])})'
 
 
 def research_question_html(week: dict) -> str:
@@ -1534,7 +1535,7 @@ def syllabus_markdown() -> str:
             lines.extend([f"**Research question of the week:** {week['research_question']}", ""])
         if week.get("guest"):
             guest = week["guest"]
-            speaker = md_link(guest["name"], guest["url"])
+            speaker = " and ".join(md_link(p["name"], p["url"]) for p in [guest, *guest.get("co_speakers", [])])
             lines.append(f"- **Guest lecture:** {speaker} ({guest['affiliation']}).")
         if week.get("slides"):
             label = week.get("slides_label", 'Week ' + str(week['week']) + ' slides (PDF)')

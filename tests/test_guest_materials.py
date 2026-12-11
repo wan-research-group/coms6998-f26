@@ -49,3 +49,12 @@ class GuestMaterialsTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class CoSpeakerTests(unittest.TestCase):
+    def test_co_speakers_render_beside_main_speaker(self):
+        guest = {"name": "A", "url": "https://a.example", "affiliation": "X",
+                 "co_speakers": [{"name": "B", "url": "https://b.example"}]}
+        html = build.guest_html(guest)
+        self.assertIn('>A</a> and <a href="https://b.example"', html)
+        self.assertTrue(html.endswith('(X)'))
